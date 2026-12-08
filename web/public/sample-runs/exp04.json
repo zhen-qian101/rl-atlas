@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "exp04_dpo_preference",
+  "title": "Direct Preference Optimization (DPO) Implicit Reward Alignment",
+  "era": "era-3",
+  "algorithm": "DPO (Rafailov et al., 2023)",
+  "device": "cpu-numpy",
+  "created_at": "2026-12-08T10:05:57.661064+00:00",
+  "hyperparams": {
+    "mode": "toy",
+    "steps": 80,
+    "beta": 0.25,
+    "lr": 0.08,
+    "n_prompts": 24,
+    "n_pairs": 192,
+    "seed": 42
+  },
+  "series_labels": {
+    "dpo_loss": "DPO Binary Cross-Entropy Loss",
+    "reward_margin": "Implicit Reward Margin (r_w - r_l)",
+    "preference_acc": "Preference Pair Accuracy",
+    "kl_from_ref": "KL(pi_theta || pi_ref)"
+  },
+  "summary": {
+    "initial_pref_acc": 0.0,
+    "final_pref_acc": 0.963542,
+    "final_reward_margin": 0.054715,
+    "final_kl_from_ref": 0.007081,
+    "ref_expected_utility": -0.0485,
+    "dpo_expected_utility": 0.0194
+  },
+  "steps": [
+    {
+      "step": 1,
+      "dpo_loss": 0.693147,
+      "reward_margin": 0.0,
+      "preference_acc": 0.0,
+      "kl_from_ref": 0.0
+    },
+    {
+      "step": 2,
+      "dpo_loss": 0.692794,
+      "reward_margin": 0.000706,
+      "preference_acc": 0.901042,
+      "kl_from_ref": 1e-06
+    },
+    {
+      "step": 4,
+      "dpo_loss": 0.692089,
+      "reward_margin": 0.002118,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 1e-05
+    },
+    {
+      "step": 6,
+      "dpo_loss": 0.691385,
+      "reward_margin": 0.003528,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 2.9e-05
+    },
+    {
+      "step": 8,
+      "dpo_loss": 0.690683,
+      "reward_margin": 0.004937,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 5.7e-05
+    },
+    {
+      "step": 10,
+      "dpo_loss": 0.689982,
+      "reward_margin": 0.006345,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 9.4e-05
+    },
+    {
+      "step": 12,
+      "dpo_loss": 0.689283,
+      "reward_margin": 0.00775,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.00014
+    },
+    {
+      "step": 14,
+      "dpo_loss": 0.688585,
+      "reward_margin": 0.009155,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.000195
+    },
+    {
+      "step": 16,
+      "dpo_loss": 0.687888,
+      "reward_margin": 0.010558,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.000259
+    },
+    {
+      "step": 18,
+      "dpo_loss": 0.687193,
+      "reward_margin": 0.01196,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.000333
+    },
+    {
+      "step": 20,
+      "dpo_loss": 0.686499,
+      "reward_margin": 0.01336,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.000416
+    },
+    {
+      "step": 22,
+      "dpo_loss": 0.685807,
+      "reward_margin": 0.014759,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.000508
+    },
+    {
+      "step": 24,
+      "dpo_loss": 0.685116,
+      "reward_margin": 0.016156,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.000609
+    },
+    {
+      "step": 26,
+      "dpo_loss": 0.684426,
+      "reward_margin": 0.017552,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.000719
+    },
+    {
+      "step": 28,
+      "dpo_loss": 0.683738,
+      "reward_margin": 0.018947,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.000838
+    },
+    {
+      "step": 30,
+      "dpo_loss": 0.683051,
+      "reward_margin": 0.02034,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.000967
+    },
+    {
+      "step": 32,
+      "dpo_loss": 0.682366,
+      "reward_margin": 0.021732,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.001104
+    },
+    {
+      "step": 34,
+      "dpo_loss": 0.681682,
+      "reward_margin": 0.023122,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.00125
+    },
+    {
+      "step": 36,
+      "dpo_loss": 0.680999,
+      "reward_margin": 0.024511,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.001406
+    },
+    {
+      "step": 38,
+      "dpo_loss": 0.680318,
+      "reward_margin": 0.025899,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.00157
+    },
+    {
+      "step": 40,
+      "dpo_loss": 0.679638,
+      "reward_margin": 0.027285,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.001744
+    },
+    {
+      "step": 42,
+      "dpo_loss": 0.67896,
+      "reward_margin": 0.028669,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.001926
+    },
+    {
+      "step": 44,
+      "dpo_loss": 0.678283,
+      "reward_margin": 0.030053,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.002118
+    },
+    {
+      "step": 46,
+      "dpo_loss": 0.677607,
+      "reward_margin": 0.031435,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.002318
+    },
+    {
+      "step": 48,
+      "dpo_loss": 0.676933,
+      "reward_margin": 0.032815,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.002528
+    },
+    {
+      "step": 50,
+      "dpo_loss": 0.67626,
+      "reward_margin": 0.034194,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.002746
+    },
+    {
+      "step": 52,
+      "dpo_loss": 0.675588,
+      "reward_margin": 0.035572,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.002973
+    },
+    {
+      "step": 54,
+      "dpo_loss": 0.674918,
+      "reward_margin": 0.036948,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.003209
+    },
+    {
+      "step": 56,
+      "dpo_loss": 0.674249,
+      "reward_margin": 0.038323,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.003454
+    },
+    {
+      "step": 58,
+      "dpo_loss": 0.673581,
+      "reward_margin": 0.039697,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.003708
+    },
+    {
+      "step": 60,
+      "dpo_loss": 0.672915,
+      "reward_margin": 0.041069,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.003971
+    },
+    {
+      "step": 62,
+      "dpo_loss": 0.67225,
+      "reward_margin": 0.04244,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.004242
+    },
+    {
+      "step": 64,
+      "dpo_loss": 0.671586,
+      "reward_margin": 0.043809,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.004523
+    },
+    {
+      "step": 66,
+      "dpo_loss": 0.670924,
+      "reward_margin": 0.045177,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.004812
+    },
+    {
+      "step": 68,
+      "dpo_loss": 0.670263,
+      "reward_margin": 0.046544,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.00511
+    },
+    {
+      "step": 70,
+      "dpo_loss": 0.669603,
+      "reward_margin": 0.047909,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.005417
+    },
+    {
+      "step": 72,
+      "dpo_loss": 0.668945,
+      "reward_margin": 0.049273,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.005732
+    },
+    {
+      "step": 74,
+      "dpo_loss": 0.668288,
+      "reward_margin": 0.050635,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.006056
+    },
+    {
+      "step": 76,
+      "dpo_loss": 0.667632,
+      "reward_margin": 0.051996,
+      "preference_acc": 0.96875,
+      "kl_from_ref": 0.006389
+    },
+    {
+      "step": 78,
+      "dpo_loss": 0.666978,
+      "reward_margin": 0.053356,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.006731
+    },
+    {
+      "step": 80,
+      "dpo_loss": 0.666325,
+      "reward_margin": 0.054715,
+      "preference_acc": 0.963542,
+      "kl_from_ref": 0.007081
+    }
+  ]
+}

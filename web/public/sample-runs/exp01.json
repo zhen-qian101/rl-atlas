@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "exp01_gridworld_qlearning",
+  "title": "Cliff Walking: Off-Policy Q-Learning vs. On-Policy SARSA",
+  "era": "era-1",
+  "algorithm": "Tabular Q-Learning & SARSA",
+  "device": "cpu-numpy",
+  "created_at": "2026-12-08T10:04:48.013082+00:00",
+  "hyperparams": {
+    "episodes": 500,
+    "alpha": 0.25,
+    "gamma": 0.99,
+    "eps_start": 0.15,
+    "eps_end": 0.02,
+    "seed": 42
+  },
+  "series_labels": {
+    "qlearning_return": "Q-Learning Return (rolling 25)",
+    "sarsa_return": "SARSA Return (rolling 25)",
+    "qlearning_eval": "Q-Learning Greedy Eval",
+    "sarsa_eval": "SARSA Greedy Eval"
+  },
+  "summary": {
+    "final_qlearning_greedy": -13.0,
+    "final_sarsa_greedy": -17.0,
+    "qlearning_cliff_falls": 153,
+    "sarsa_cliff_falls": 61,
+    "optimal_path_return": -13.0
+  },
+  "steps": [
+    {
+      "step": 12,
+      "qlearning_return": -307.916667,
+      "sarsa_return": -338.583333,
+      "qlearning_eval": -100.0,
+      "sarsa_eval": -100.0
+    },
+    {
+      "step": 24,
+      "qlearning_return": -247.541667,
+      "sarsa_return": -222.458333,
+      "qlearning_eval": -100.0,
+      "sarsa_eval": -100.0
+    },
+    {
+      "step": 36,
+      "qlearning_return": -147.0,
+      "sarsa_return": -95.28,
+      "qlearning_eval": -100.0,
+      "sarsa_eval": -100.0
+    },
+    {
+      "step": 48,
+      "qlearning_return": -103.84,
+      "sarsa_return": -68.44,
+      "qlearning_eval": -100.0,
+      "sarsa_eval": -100.0
+    },
+    {
+      "step": 60,
+      "qlearning_return": -98.44,
+      "sarsa_return": -66.56,
+      "qlearning_eval": -100.0,
+      "sarsa_eval": -100.0
+    },
+    {
+      "step": 72,
+      "qlearning_return": -85.2,
+      "sarsa_return": -61.32,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -15.0
+    },
+    {
+      "step": 84,
+      "qlearning_return": -68.16,
+      "sarsa_return": -33.04,
+      "qlearning_eval": -100.0,
+      "sarsa_eval": -100.0
+    },
+    {
+      "step": 96,
+      "qlearning_return": -60.36,
+      "sarsa_return": -23.24,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 108,
+      "qlearning_return": -65.68,
+      "sarsa_return": -35.12,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -15.0
+    },
+    {
+      "step": 120,
+      "qlearning_return": -94.6,
+      "sarsa_return": -45.04,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -100.0
+    },
+    {
+      "step": 132,
+      "qlearning_return": -80.2,
+      "sarsa_return": -41.92,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -100.0
+    },
+    {
+      "step": 144,
+      "qlearning_return": -40.8,
+      "sarsa_return": -43.96,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -15.0
+    },
+    {
+      "step": 156,
+      "qlearning_return": -32.04,
+      "sarsa_return": -42.88,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -100.0
+    },
+    {
+      "step": 168,
+      "qlearning_return": -61.68,
+      "sarsa_return": -36.72,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 180,
+      "qlearning_return": -52.52,
+      "sarsa_return": -33.6,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 192,
+      "qlearning_return": -27.32,
+      "sarsa_return": -24.28,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 204,
+      "qlearning_return": -44.96,
+      "sarsa_return": -24.16,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 216,
+      "qlearning_return": -44.8,
+      "sarsa_return": -28.04,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 228,
+      "qlearning_return": -57.4,
+      "sarsa_return": -24.08,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 240,
+      "qlearning_return": -57.12,
+      "sarsa_return": -19.72,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 252,
+      "qlearning_return": -32.0,
+      "sarsa_return": -23.12,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 264,
+      "qlearning_return": -35.84,
+      "sarsa_return": -22.88,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 276,
+      "qlearning_return": -40.08,
+      "sarsa_return": -18.64,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 288,
+      "qlearning_return": -43.64,
+      "sarsa_return": -27.0,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -100.0
+    },
+    {
+      "step": 300,
+      "qlearning_return": -39.44,
+      "sarsa_return": -27.2,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 312,
+      "qlearning_return": -27.04,
+      "sarsa_return": -18.92,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 324,
+      "qlearning_return": -31.64,
+      "sarsa_return": -18.84,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 336,
+      "qlearning_return": -31.92,
+      "sarsa_return": -18.92,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 348,
+      "qlearning_return": -40.4,
+      "sarsa_return": -18.52,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 360,
+      "qlearning_return": -26.92,
+      "sarsa_return": -17.84,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 372,
+      "qlearning_return": -26.96,
+      "sarsa_return": -17.6,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 384,
+      "qlearning_return": -34.88,
+      "sarsa_return": -17.56,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 396,
+      "qlearning_return": -34.16,
+      "sarsa_return": -17.56,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 408,
+      "qlearning_return": -22.08,
+      "sarsa_return": -17.6,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 420,
+      "qlearning_return": -17.96,
+      "sarsa_return": -17.8,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 432,
+      "qlearning_return": -21.8,
+      "sarsa_return": -17.56,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 444,
+      "qlearning_return": -17.92,
+      "sarsa_return": -17.44,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 456,
+      "qlearning_return": -18.16,
+      "sarsa_return": -17.64,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 468,
+      "qlearning_return": -17.72,
+      "sarsa_return": -17.68,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 480,
+      "qlearning_return": -13.32,
+      "sarsa_return": -17.56,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 492,
+      "qlearning_return": -13.2,
+      "sarsa_return": -17.28,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    },
+    {
+      "step": 500,
+      "qlearning_return": -17.16,
+      "sarsa_return": -17.4,
+      "qlearning_eval": -13.0,
+      "sarsa_eval": -17.0
+    }
+  ]
+}

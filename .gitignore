@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node & Cloudflare
+node_modules/
+web/dist/
+web/.wrangler/
+web/.wrangler-dry/
+web/.dev.vars
+*.tsbuildinfo
+
+# Large ML artifacts (keep in Google Drive RL/ or local desktop, never GitHub)
+runs/
+checkpoints/
+pdfs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.gguf
+wandb/
+
+# Local tooling
+.gemini/
+.DS_Store
+.env
+.env.local

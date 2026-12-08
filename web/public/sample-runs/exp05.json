@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "exp05_grpo_dapo_verifiable_math",
+  "title": "Verifiable Math RLVR: GRPO vs. DAPO vs. Dr. GRPO",
+  "era": "era-4",
+  "algorithm": "GRPO / DAPO / Dr. GRPO",
+  "device": "cpu-numpy",
+  "created_at": "2026-12-08T10:05:05.360802+00:00",
+  "hyperparams": {
+    "mode": "toy",
+    "steps": 80,
+    "group_size": 8,
+    "n_prompts": 16,
+    "lr": 0.35,
+    "seed": 42
+  },
+  "series_labels": {
+    "grpo_acc": "GRPO Pass@1 Accuracy",
+    "dapo_acc": "DAPO Pass@1 Accuracy",
+    "dr_grpo_acc": "Dr. GRPO Pass@1 Accuracy",
+    "grpo_wrong_len": "GRPO Wrong-Answer Length",
+    "dapo_wrong_len": "DAPO Wrong-Answer Length",
+    "dr_grpo_wrong_len": "Dr. GRPO Wrong-Answer Length"
+  },
+  "summary": {
+    "grpo_final_acc": 0.9659,
+    "dapo_final_acc": 0.9968,
+    "dr_grpo_final_acc": 0.9451,
+    "grpo_final_wrong_len": 20.05,
+    "dapo_final_wrong_len": 9.86,
+    "dr_grpo_final_wrong_len": 10.58
+  },
+  "steps": [
+    {
+      "step": 1,
+      "grpo_acc": 0.223589,
+      "dapo_acc": 0.243106,
+      "dr_grpo_acc": 0.204919,
+      "grpo_wrong_len": 15.878467,
+      "dapo_wrong_len": 14.856052,
+      "dr_grpo_wrong_len": 15.235155
+    },
+    {
+      "step": 2,
+      "grpo_acc": 0.249999,
+      "dapo_acc": 0.305171,
+      "dr_grpo_acc": 0.214391,
+      "grpo_wrong_len": 16.167045,
+      "dapo_wrong_len": 14.427983,
+      "dr_grpo_wrong_len": 15.043685
+    },
+    {
+      "step": 4,
+      "grpo_acc": 0.317716,
+      "dapo_acc": 0.463701,
+      "dr_grpo_acc": 0.236116,
+      "grpo_wrong_len": 16.630787,
+      "dapo_wrong_len": 13.125587,
+      "dr_grpo_wrong_len": 14.597699
+    },
+    {
+      "step": 6,
+      "grpo_acc": 0.400808,
+      "dapo_acc": 0.636651,
+      "dr_grpo_acc": 0.255521,
+      "grpo_wrong_len": 17.175944,
+      "dapo_wrong_len": 11.928452,
+      "dr_grpo_wrong_len": 14.291438
+    },
+    {
+      "step": 8,
+      "grpo_acc": 0.489637,
+      "dapo_acc": 0.783699,
+      "dr_grpo_acc": 0.28223,
+      "grpo_wrong_len": 17.645557,
+      "dapo_wrong_len": 11.349901,
+      "dr_grpo_wrong_len": 13.926975
+    },
+    {
+      "step": 10,
+      "grpo_acc": 0.585048,
+      "dapo_acc": 0.871269,
+      "dr_grpo_acc": 0.310681,
+      "grpo_wrong_len": 18.155499,
+      "dapo_wrong_len": 11.058453,
+      "dr_grpo_wrong_len": 13.537619
+    },
+    {
+      "step": 12,
+      "grpo_acc": 0.667821,
+      "dapo_acc": 0.917337,
+      "dr_grpo_acc": 0.342216,
+      "grpo_wrong_len": 18.361496,
+      "dapo_wrong_len": 11.154445,
+      "dr_grpo_wrong_len": 13.188449
+    },
+    {
+      "step": 14,
+      "grpo_acc": 0.734854,
+      "dapo_acc": 0.946006,
+      "dr_grpo_acc": 0.378244,
+      "grpo_wrong_len": 18.510277,
+      "dapo_wrong_len": 11.035733,
+      "dr_grpo_wrong_len": 12.801307
+    },
+    {
+      "step": 16,
+      "grpo_acc": 0.781584,
+      "dapo_acc": 0.961405,
+      "dr_grpo_acc": 0.417001,
+      "grpo_wrong_len": 18.494194,
+      "dapo_wrong_len": 10.85877,
+      "dr_grpo_wrong_len": 12.5104
+    },
+    {
+      "step": 18,
+      "grpo_acc": 0.820603,
+      "dapo_acc": 0.970956,
+      "dr_grpo_acc": 0.456245,
+      "grpo_wrong_len": 18.516995,
+      "dapo_wrong_len": 10.603035,
+      "dr_grpo_wrong_len": 12.207369
+    },
+    {
+      "step": 20,
+      "grpo_acc": 0.847202,
+      "dapo_acc": 0.974983,
+      "dr_grpo_acc": 0.496664,
+      "grpo_wrong_len": 18.631379,
+      "dapo_wrong_len": 10.695452,
+      "dr_grpo_wrong_len": 12.05201
+    },
+    {
+      "step": 22,
+      "grpo_acc": 0.867526,
+      "dapo_acc": 0.978261,
+      "dr_grpo_acc": 0.537122,
+      "grpo_wrong_len": 18.99172,
+      "dapo_wrong_len": 10.617814,
+      "dr_grpo_wrong_len": 11.934628
+    },
+    {
+      "step": 24,
+      "grpo_acc": 0.885275,
+      "dapo_acc": 0.981358,
+      "dr_grpo_acc": 0.581856,
+      "grpo_wrong_len": 18.918447,
+      "dapo_wrong_len": 10.406186,
+      "dr_grpo_wrong_len": 11.694376
+    },
+    {
+      "step": 26,
+      "grpo_acc": 0.898961,
+      "dapo_acc": 0.984997,
+      "dr_grpo_acc": 0.621499,
+      "grpo_wrong_len": 19.102433,
+      "dapo_wrong_len": 10.111281,
+      "dr_grpo_wrong_len": 11.525287
+    },
+    {
+      "step": 28,
+      "grpo_acc": 0.909566,
+      "dapo_acc": 0.987006,
+      "dr_grpo_acc": 0.660297,
+      "grpo_wrong_len": 19.30176,
+      "dapo_wrong_len": 10.014675,
+      "dr_grpo_wrong_len": 11.43848
+    },
+    {
+      "step": 30,
+      "grpo_acc": 0.916477,
+      "dapo_acc": 0.98812,
+      "dr_grpo_acc": 0.688362,
+      "grpo_wrong_len": 19.299393,
+      "dapo_wrong_len": 10.017577,
+      "dr_grpo_wrong_len": 11.31109
+    },
+    {
+      "step": 32,
+      "grpo_acc": 0.92063,
+      "dapo_acc": 0.988755,
+      "dr_grpo_acc": 0.719231,
+      "grpo_wrong_len": 19.286331,
+      "dapo_wrong_len": 10.123128,
+      "dr_grpo_wrong_len": 11.167217
+    },
+    {
+      "step": 34,
+      "grpo_acc": 0.927171,
+      "dapo_acc": 0.989293,
+      "dr_grpo_acc": 0.746868,
+      "grpo_wrong_len": 19.421945,
+      "dapo_wrong_len": 10.048774,
+      "dr_grpo_wrong_len": 11.136476
+    },
+    {
+      "step": 36,
+      "grpo_acc": 0.932514,
+      "dapo_acc": 0.990182,
+      "dr_grpo_acc": 0.771218,
+      "grpo_wrong_len": 19.455014,
+      "dapo_wrong_len": 9.925599,
+      "dr_grpo_wrong_len": 11.076573
+    },
+    {
+      "step": 38,
+      "grpo_acc": 0.934442,
+      "dapo_acc": 0.991089,
+      "dr_grpo_acc": 0.788413,
+      "grpo_wrong_len": 19.504596,
+      "dapo_wrong_len": 9.741489,
+      "dr_grpo_wrong_len": 11.090289
+    },
+    {
+      "step": 40,
+      "grpo_acc": 0.935461,
+      "dapo_acc": 0.991089,
+      "dr_grpo_acc": 0.806123,
+      "grpo_wrong_len": 19.526195,
+      "dapo_wrong_len": 9.741489,
+      "dr_grpo_wrong_len": 11.094759
+    },
+    {
+      "step": 42,
+      "grpo_acc": 0.93975,
+      "dapo_acc": 0.99137,
+      "dr_grpo_acc": 0.823628,
+      "grpo_wrong_len": 19.565373,
+      "dapo_wrong_len": 9.79082,
+      "dr_grpo_wrong_len": 10.996117
+    },
+    {
+      "step": 44,
+      "grpo_acc": 0.942065,
+      "dapo_acc": 0.992187,
+      "dr_grpo_acc": 0.837575,
+      "grpo_wrong_len": 19.632176,
+      "dapo_wrong_len": 9.943983,
+      "dr_grpo_wrong_len": 11.014795
+    },
+    {
+      "step": 46,
+      "grpo_acc": 0.942625,
+      "dapo_acc": 0.992453,
+      "dr_grpo_acc": 0.850181,
+      "grpo_wrong_len": 19.587146,
+      "dapo_wrong_len": 9.877853,
+      "dr_grpo_wrong_len": 11.008078
+    },
+    {
+      "step": 48,
+      "grpo_acc": 0.944715,
+      "dapo_acc": 0.993103,
+      "dr_grpo_acc": 0.86024,
+      "grpo_wrong_len": 19.639562,
+      "dapo_wrong_len": 9.766581,
+      "dr_grpo_wrong_len": 10.947023
+    },
+    {
+      "step": 50,
+      "grpo_acc": 0.945918,
+      "dapo_acc": 0.993703,
+      "dr_grpo_acc": 0.870517,
+      "grpo_wrong_len": 19.702448,
+      "dapo_wrong_len": 9.740631,
+      "dr_grpo_wrong_len": 10.919129
+    },
+    {
+      "step": 52,
+      "grpo_acc": 0.949151,
+      "dapo_acc": 0.994147,
+      "dr_grpo_acc": 0.881305,
+      "grpo_wrong_len": 19.68299,
+      "dapo_wrong_len": 9.717899,
+      "dr_grpo_wrong_len": 10.817756
+    },
+    {
+      "step": 54,
+      "grpo_acc": 0.949971,
+      "dapo_acc": 0.994355,
+      "dr_grpo_acc": 0.889088,
+      "grpo_wrong_len": 19.537631,
+      "dapo_wrong_len": 9.780161,
+      "dr_grpo_wrong_len": 10.764094
+    },
+    {
+      "step": 56,
+      "grpo_acc": 0.953729,
+      "dapo_acc": 0.995029,
+      "dr_grpo_acc": 0.897991,
+      "grpo_wrong_len": 19.664086,
+      "dapo_wrong_len": 9.796634,
+      "dr_grpo_wrong_len": 10.628189
+    },
+    {
+      "step": 58,
+      "grpo_acc": 0.953742,
+      "dapo_acc": 0.995171,
+      "dr_grpo_acc": 0.903904,
+      "grpo_wrong_len": 19.630527,
+      "dapo_wrong_len": 9.84476,
+      "dr_grpo_wrong_len": 10.627938
+    },
+    {
+      "step": 60,
+      "grpo_acc": 0.956547,
+      "dapo_acc": 0.995338,
+      "dr_grpo_acc": 0.91027,
+      "grpo_wrong_len": 19.688612,
+      "dapo_wrong_len": 9.834479,
+      "dr_grpo_wrong_len": 10.56889
+    },
+    {
+      "step": 62,
+      "grpo_acc": 0.958425,
+      "dapo_acc": 0.995465,
+      "dr_grpo_acc": 0.915525,
+      "grpo_wrong_len": 19.754122,
+      "dapo_wrong_len": 9.870843,
+      "dr_grpo_wrong_len": 10.599211
+    },
+    {
+      "step": 64,
+      "grpo_acc": 0.96115,
+      "dapo_acc": 0.995695,
+      "dr_grpo_acc": 0.921799,
+      "grpo_wrong_len": 19.852303,
+      "dapo_wrong_len": 9.859713,
+      "dr_grpo_wrong_len": 10.575342
+    },
+    {
+      "step": 66,
+      "grpo_acc": 0.961611,
+      "dapo_acc": 0.995832,
+      "dr_grpo_acc": 0.925311,
+      "grpo_wrong_len": 19.968505,
+      "dapo_wrong_len": 9.803586,
+      "dr_grpo_wrong_len": 10.665428
+    },
+    {
+      "step": 68,
+      "grpo_acc": 0.962281,
+      "dapo_acc": 0.995893,
+      "dr_grpo_acc": 0.928995,
+      "grpo_wrong_len": 19.990733,
+      "dapo_wrong_len": 9.826812,
+      "dr_grpo_wrong_len": 10.599895
+    },
+    {
+      "step": 70,
+      "grpo_acc": 0.963252,
+      "dapo_acc": 0.996125,
+      "dr_grpo_acc": 0.932245,
+      "grpo_wrong_len": 20.021145,
+      "dapo_wrong_len": 9.817399,
+      "dr_grpo_wrong_len": 10.645914
+    },
+    {
+      "step": 72,
+      "grpo_acc": 0.963837,
+      "dapo_acc": 0.996261,
+      "dr_grpo_acc": 0.936422,
+      "grpo_wrong_len": 19.861925,
+      "dapo_wrong_len": 9.77208,
+      "dr_grpo_wrong_len": 10.563182
+    },
+    {
+      "step": 74,
+      "grpo_acc": 0.964128,
+      "dapo_acc": 0.996517,
+      "dr_grpo_acc": 0.938683,
+      "grpo_wrong_len": 19.885697,
+      "dapo_wrong_len": 9.796119,
+      "dr_grpo_wrong_len": 10.586601
+    },
+    {
+      "step": 76,
+      "grpo_acc": 0.963573,
+      "dapo_acc": 0.996595,
+      "dr_grpo_acc": 0.941187,
+      "grpo_wrong_len": 19.860845,
+      "dapo_wrong_len": 9.847971,
+      "dr_grpo_wrong_len": 10.572155
+    },
+    {
+      "step": 78,
+      "grpo_acc": 0.965471,
+      "dapo_acc": 0.996766,
+      "dr_grpo_acc": 0.943139,
+      "grpo_wrong_len": 19.982685,
+      "dapo_wrong_len": 9.855154,
+      "dr_grpo_wrong_len": 10.541904
+    },
+    {
+      "step": 80,
+      "grpo_acc": 0.96589,
+      "dapo_acc": 0.996766,
+      "dr_grpo_acc": 0.945095,
+      "grpo_wrong_len": 20.047837,
+      "dapo_wrong_len": 9.855154,
+      "dr_grpo_wrong_len": 10.58305
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-atlas"
+version = "0.1.0"
+description = "Interactive learning atlas and RTX 5090 experiment suite for Reinforcement Learning (AlphaGo to LLM Post-Training & Deep Think)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "zhen-qian101", email = "90771509+zhen-qian101@users.noreply.github.com" }]
+dependencies = [
+  "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6",
+]
+# Desktop NVIDIA RTX 5090 (Blackwell sm_120) requires PyTorch built with CUDA 12.8+:
+#   pip install --index-url https://download.pytorch.org/whl/cu128 torch torchvision
+#   pip install -e ".[rtx5090]"
+rtx5090 = [
+  "torch>=2.7.0",
+  "transformers>=4.51.0",
+  "trl>=0.17.0",
+  "peft>=0.15.0",
+  "datasets>=3.3.0",
+  "accelerate>=1.5.0",
+  "bitsandbytes>=0.45.0",
+  "vllm>=0.8.5",
+  "gymnasium>=1.0.0",
+  "matplotlib>=3.9.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["experiments*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "exp02_alphazero_connect4",
+  "title": "AlphaZero Self-Play + PUCT MCTS on Connect-4",
+  "era": "era-2",
+  "algorithm": "AlphaZero (Dual-Head Net + PUCT MCTS)",
+  "device": "cpu-numpy",
+  "created_at": "2026-12-08T10:05:51.545738+00:00",
+  "hyperparams": {
+    "mode": "numpy",
+    "iterations": 10,
+    "games_per_iter": 6,
+    "mcts_sims": 20,
+    "seed": 42
+  },
+  "series_labels": {
+    "win_rate_vs_random": "Win Rate vs Random Opponent",
+    "policy_loss": "MCTS Policy Cross-Entropy Loss",
+    "value_loss": "Outcome Value MSE Loss"
+  },
+  "summary": {
+    "final_win_rate_vs_random": 0.8,
+    "final_policy_loss": 1.93041,
+    "final_value_loss": 0.849332,
+    "total_self_play_positions": 1050
+  },
+  "steps": [
+    {
+      "step": 1,
+      "win_rate_vs_random": 0.7,
+      "policy_loss": 1.96796,
+      "value_loss": 0.942523
+    },
+    {
+      "step": 2,
+      "win_rate_vs_random": 0.9,
+      "policy_loss": 1.95027,
+      "value_loss": 1.069692
+    },
+    {
+      "step": 3,
+      "win_rate_vs_random": 0.8,
+      "policy_loss": 1.93152,
+      "value_loss": 0.914625
+    },
+    {
+      "step": 4,
+      "win_rate_vs_random": 0.6,
+      "policy_loss": 1.919771,
+      "value_loss": 0.902499
+    },
+    {
+      "step": 5,
+      "win_rate_vs_random": 0.9,
+      "policy_loss": 1.923534,
+      "value_loss": 0.903359
+    },
+    {
+      "step": 6,
+      "win_rate_vs_random": 0.9,
+      "policy_loss": 1.940868,
+      "value_loss": 0.869242
+    },
+    {
+      "step": 7,
+      "win_rate_vs_random": 0.9,
+      "policy_loss": 1.942937,
+      "value_loss": 0.894185
+    },
+    {
+      "step": 8,
+      "win_rate_vs_random": 1.0,
+      "policy_loss": 1.928146,
+      "value_loss": 0.872017
+    },
+    {
+      "step": 9,
+      "win_rate_vs_random": 0.8,
+      "policy_loss": 1.93125,
+      "value_loss": 0.864219
+    },
+    {
+      "step": 10,
+      "win_rate_vs_random": 0.8,
+      "policy_loss": 1.93041,
+      "value_loss": 0.849332
+    }
+  ]
+}

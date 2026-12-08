@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "exp03_ppo_cartpole",
+  "title": "PPO with GAE(lambda) & Clipped Surrogate on CartPole",
+  "era": "era-1",
+  "algorithm": "PPO-Clip (Schulman et al., 2017)",
+  "device": "cpu-numpy",
+  "created_at": "2026-12-08T10:05:01.418896+00:00",
+  "hyperparams": {
+    "updates": 55,
+    "steps_per_update": 256,
+    "ppo_epochs": 4,
+    "clip_eps": 0.2,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "seed": 42
+  },
+  "series_labels": {
+    "mean_return": "Mean Episode Return",
+    "approx_kl": "Approx KL Divergence",
+    "clip_fraction": "Clipped Ratio Fraction",
+    "policy_entropy": "Policy Entropy (nats)"
+  },
+  "summary": {
+    "initial_return": 31.857143,
+    "final_return": 154.0,
+    "peak_return": 181.1,
+    "final_approx_kl": 0.007345
+  },
+  "steps": [
+    {
+      "step": 256,
+      "mean_return": 31.857143,
+      "approx_kl": 0.000995,
+      "clip_fraction": 0.0,
+      "policy_entropy": 0.672426
+    },
+    {
+      "step": 512,
+      "mean_return": 38.0,
+      "approx_kl": 0.003042,
+      "clip_fraction": 0.019531,
+      "policy_entropy": 0.664595
+    },
+    {
+      "step": 768,
+      "mean_return": 37.7,
+      "approx_kl": 0.003183,
+      "clip_fraction": 0.027344,
+      "policy_entropy": 0.635455
+    },
+    {
+      "step": 1024,
+      "mean_return": 50.4,
+      "approx_kl": 0.000219,
+      "clip_fraction": 0.0,
+      "policy_entropy": 0.644726
+    },
+    {
+      "step": 1280,
+      "mean_return": 64.2,
+      "approx_kl": 0.004461,
+      "clip_fraction": 0.029297,
+      "policy_entropy": 0.627381
+    },
+    {
+      "step": 1536,
+      "mean_return": 77.4,
+      "approx_kl": 0.00548,
+      "clip_fraction": 0.054688,
+      "policy_entropy": 0.646311
+    },
+    {
+      "step": 1792,
+      "mean_return": 65.1,
+      "approx_kl": 0.001152,
+      "clip_fraction": 0.0,
+      "policy_entropy": 0.647956
+    },
+    {
+      "step": 2048,
+      "mean_return": 59.3,
+      "approx_kl": 0.009156,
+      "clip_fraction": 0.104492,
+      "policy_entropy": 0.653251
+    },
+    {
+      "step": 2304,
+      "mean_return": 50.5,
+      "approx_kl": 0.00484,
+      "clip_fraction": 0.039062,
+      "policy_entropy": 0.653205
+    },
+    {
+      "step": 2560,
+      "mean_return": 30.3,
+      "approx_kl": 0.008927,
+      "clip_fraction": 0.067383,
+      "policy_entropy": 0.639045
+    },
+    {
+      "step": 2816,
+      "mean_return": 34.8,
+      "approx_kl": 0.003328,
+      "clip_fraction": 0.004883,
+      "policy_entropy": 0.626421
+    },
+    {
+      "step": 3072,
+      "mean_return": 46.3,
+      "approx_kl": 0.010058,
+      "clip_fraction": 0.12207,
+      "policy_entropy": 0.622905
+    },
+    {
+      "step": 3328,
+      "mean_return": 58.5,
+      "approx_kl": 0.010938,
+      "clip_fraction": 0.107422,
+      "policy_entropy": 0.638161
+    },
+    {
+      "step": 3584,
+      "mean_return": 52.6,
+      "approx_kl": 0.002691,
+      "clip_fraction": 0.017578,
+      "policy_entropy": 0.623752
+    },
+    {
+      "step": 3840,
+      "mean_return": 50.1,
+      "approx_kl": 0.006986,
+      "clip_fraction": 0.013672,
+      "policy_entropy": 0.620261
+    },
+    {
+      "step": 4096,
+      "mean_return": 72.7,
+      "approx_kl": 0.006437,
+      "clip_fraction": 0.045898,
+      "policy_entropy": 0.626578
+    },
+    {
+      "step": 4352,
+      "mean_return": 84.3,
+      "approx_kl": 0.001314,
+      "clip_fraction": 0.000977,
+      "policy_entropy": 0.638022
+    },
+    {
+      "step": 4608,
+      "mean_return": 97.8,
+      "approx_kl": 0.006796,
+      "clip_fraction": 0.075195,
+      "policy_entropy": 0.63352
+    },
+    {
+      "step": 4864,
+      "mean_return": 75.1,
+      "approx_kl": 0.009828,
+      "clip_fraction": 0.110352,
+      "policy_entropy": 0.634018
+    },
+    {
+      "step": 5120,
+      "mean_return": 74.8,
+      "approx_kl": 0.001622,
+      "clip_fraction": 0.001953,
+      "policy_entropy": 0.642518
+    },
+    {
+      "step": 5376,
+      "mean_return": 61.9,
+      "approx_kl": 0.007334,
+      "clip_fraction": 0.063477,
+      "policy_entropy": 0.601733
+    },
+    {
+      "step": 5632,
+      "mean_return": 60.2,
+      "approx_kl": 0.002323,
+      "clip_fraction": 0.014648,
+      "policy_entropy": 0.610497
+    },
+    {
+      "step": 5888,
+      "mean_return": 61.7,
+      "approx_kl": 0.014127,
+      "clip_fraction": 0.139648,
+      "policy_entropy": 0.601925
+    },
+    {
+      "step": 6144,
+      "mean_return": 73.5,
+      "approx_kl": 0.002721,
+      "clip_fraction": 0.005859,
+      "policy_entropy": 0.622378
+    },
+    {
+      "step": 6400,
+      "mean_return": 104.6,
+      "approx_kl": 0.005137,
+      "clip_fraction": 0.021484,
+      "policy_entropy": 0.626971
+    },
+    {
+      "step": 6656,
+      "mean_return": 111.6,
+      "approx_kl": 0.005797,
+      "clip_fraction": 0.052734,
+      "policy_entropy": 0.589888
+    },
+    {
+      "step": 6912,
+      "mean_return": 109.7,
+      "approx_kl": 0.007486,
+      "clip_fraction": 0.057617,
+      "policy_entropy": 0.619003
+    },
+    {
+      "step": 7168,
+      "mean_return": 108.5,
+      "approx_kl": 0.007814,
+      "clip_fraction": 0.039062,
+      "policy_entropy": 0.618486
+    },
+    {
+      "step": 7424,
+      "mean_return": 82.0,
+      "approx_kl": 0.009443,
+      "clip_fraction": 0.098633,
+      "policy_entropy": 0.583648
+    },
+    {
+      "step": 7680,
+      "mean_return": 83.8,
+      "approx_kl": 0.00904,
+      "clip_fraction": 0.116211,
+      "policy_entropy": 0.606321
+    },
+    {
+      "step": 7936,
+      "mean_return": 82.2,
+      "approx_kl": 0.008172,
+      "clip_fraction": 0.066406,
+      "policy_entropy": 0.580181
+    },
+    {
+      "step": 8192,
+      "mean_return": 75.9,
+      "approx_kl": 0.017707,
+      "clip_fraction": 0.228516,
+      "policy_entropy": 0.597399
+    },
+    {
+      "step": 8448,
+      "mean_return": 84.4,
+      "approx_kl": 0.013265,
+      "clip_fraction": 0.12793,
+      "policy_entropy": 0.592487
+    },
+    {
+      "step": 8704,
+      "mean_return": 83.5,
+      "approx_kl": 0.00125,
+      "clip_fraction": 0.000977,
+      "policy_entropy": 0.615602
+    },
+    {
+      "step": 8960,
+      "mean_return": 99.0,
+      "approx_kl": 0.006571,
+      "clip_fraction": 0.049805,
+      "policy_entropy": 0.612172
+    },
+    {
+      "step": 9216,
+      "mean_return": 110.6,
+      "approx_kl": 0.002927,
+      "clip_fraction": 0.010742,
+      "policy_entropy": 0.623814
+    },
+    {
+      "step": 9472,
+      "mean_return": 102.9,
+      "approx_kl": 0.007559,
+      "clip_fraction": 0.064453,
+      "policy_entropy": 0.609638
+    },
+    {
+      "step": 9728,
+      "mean_return": 86.1,
+      "approx_kl": 0.00401,
+      "clip_fraction": 0.03125,
+      "policy_entropy": 0.588036
+    },
+    {
+      "step": 9984,
+      "mean_return": 76.1,
+      "approx_kl": 0.0069,
+      "clip_fraction": 0.048828,
+      "policy_entropy": 0.59629
+    },
+    {
+      "step": 10240,
+      "mean_return": 86.5,
+      "approx_kl": 0.004711,
+      "clip_fraction": 0.026367,
+      "policy_entropy": 0.591638
+    },
+    {
+      "step": 10496,
+      "mean_return": 81.6,
+      "approx_kl": 0.001004,
+      "clip_fraction": 0.005859,
+      "policy_entropy": 0.593113
+    },
+    {
+      "step": 10752,
+      "mean_return": 91.0,
+      "approx_kl": 0.006673,
+      "clip_fraction": 0.050781,
+      "policy_entropy": 0.600448
+    },
+    {
+      "step": 11008,
+      "mean_return": 125.7,
+      "approx_kl": 0.002642,
+      "clip_fraction": 0.020508,
+      "policy_entropy": 0.579662
+    },
+    {
+      "step": 11264,
+      "mean_return": 104.9,
+      "approx_kl": 0.002103,
+      "clip_fraction": 0.010742,
+      "policy_entropy": 0.577885
+    },
+    {
+      "step": 11520,
+      "mean_return": 110.0,
+      "approx_kl": 0.011883,
+      "clip_fraction": 0.09375,
+      "policy_entropy": 0.569231
+    },
+    {
+      "step": 11776,
+      "mean_return": 116.4,
+      "approx_kl": 0.0064,
+      "clip_fraction": 0.052734,
+      "policy_entropy": 0.581603
+    },
+    {
+      "step": 12032,
+      "mean_return": 99.1,
+      "approx_kl": 0.006097,
+      "clip_fraction": 0.055664,
+      "policy_entropy": 0.581741
+    },
+    {
+      "step": 12288,
+      "mean_return": 99.1,
+      "approx_kl": 0.008179,
+      "clip_fraction": 0.037109,
+      "policy_entropy": 0.615531
+    },
+    {
+      "step": 12544,
+      "mean_return": 140.6,
+      "approx_kl": 0.013469,
+      "clip_fraction": 0.098633,
+      "policy_entropy": 0.578622
+    },
+    {
+      "step": 12800,
+      "mean_return": 146.3,
+      "approx_kl": 0.002701,
+      "clip_fraction": 0.011719,
+      "policy_entropy": 0.61583
+    },
+    {
+      "step": 13056,
+      "mean_return": 174.8,
+      "approx_kl": 0.005077,
+      "clip_fraction": 0.039062,
+      "policy_entropy": 0.577081
+    },
+    {
+      "step": 13312,
+      "mean_return": 171.3,
+      "approx_kl": 0.001477,
+      "clip_fraction": 0.006836,
+      "policy_entropy": 0.597961
+    },
+    {
+      "step": 13568,
+      "mean_return": 171.5,
+      "approx_kl": 0.004314,
+      "clip_fraction": 0.036133,
+      "policy_entropy": 0.590458
+    },
+    {
+      "step": 13824,
+      "mean_return": 181.1,
+      "approx_kl": 0.001194,
+      "clip_fraction": 0.0,
+      "policy_entropy": 0.590349
+    },
+    {
+      "step": 14080,
+      "mean_return": 154.0,
+      "approx_kl": 0.007345,
+      "clip_fraction": 0.083984,
+      "policy_entropy": 0.592399
+    }
+  ]
+}

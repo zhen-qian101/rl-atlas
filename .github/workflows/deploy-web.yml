@@ -1,0 +1,57 @@
+# Publishes the minimalist RL Atlas web app (web/dist) to Cloudflare Workers
+# Static Assets when web/** changes on main, or via manual workflow_dispatch.
+#
+# Repository secrets required (Settings -> Secrets and variables -> Actions):
+#   CLOUDFLARE_API_TOKEN   API token with "Workers Scripts: Edit"
+#   CLOUDFLARE_ACCOUNT_ID  Cloudflare Account ID
+# If not yet configured, the build still succeeds and deploy is skipped cleanly.
+name: Deploy web app
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "web/**"
+      - ".github/workflows/deploy-web.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-web
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Build & deploy to Cloudflare Workers
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: web/.nvmrc
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
+      - name: Deploy skipped (no Cloudflare token yet)
+        if: env.HAS_CF_TOKEN != 'true'
+        run: |
+          echo "::notice title=Deploy skipped::CLOUDFLARE_API_TOKEN is not set. Add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID in GitHub repository secrets to enable automatic Cloudflare Workers deploys."
+      - name: Deploy to Cloudflare Workers
+        if: env.HAS_CF_TOKEN == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: web
+          command: deploy

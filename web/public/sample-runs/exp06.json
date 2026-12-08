@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "exp06_parallel_test_time_search",
+  "title": "Inference-Time Compute Scaling: Majority Vote vs. ORM vs. PRM vs. Parallel Revision",
+  "era": "era-5",
+  "algorithm": "Test-Time Search & Parallel Hypothesis Synthesis",
+  "device": "cpu-numpy",
+  "created_at": "2026-12-08T10:05:07.029543+00:00",
+  "hyperparams": {
+    "problems": 300,
+    "steps_per_proof": 5,
+    "budgets": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "seed": 42
+  },
+  "series_labels": {
+    "pass_at_1": "Single-Pass (Pass@1)",
+    "majority_vote": "Majority Voting (Self-Consistency)",
+    "orm_best_of_n": "ORM Best-of-N",
+    "prm_best_of_n": "PRM Best-of-N (Step-Level)",
+    "parallel_revise": "Parallel Critique & Revision (Deep Think)"
+  },
+  "summary": {
+    "max_budget_n": 64,
+    "pass_at_1": 0.376667,
+    "majority_vote_at_max": 0.506667,
+    "orm_at_max": 0.723333,
+    "prm_at_max": 0.976667,
+    "parallel_revise_at_max": 0.99
+  },
+  "steps": [
+    {
+      "step": 1,
+      "pass_at_1": 0.376667,
+      "majority_vote": 0.376667,
+      "orm_best_of_n": 0.376667,
+      "prm_best_of_n": 0.376667,
+      "parallel_revise": 0.376667
+    },
+    {
+      "step": 2,
+      "pass_at_1": 0.376667,
+      "majority_vote": 0.376667,
+      "orm_best_of_n": 0.443333,
+      "prm_best_of_n": 0.51,
+      "parallel_revise": 0.52
+    },
+    {
+      "step": 4,
+      "pass_at_1": 0.376667,
+      "majority_vote": 0.416667,
+      "orm_best_of_n": 0.543333,
+      "prm_best_of_n": 0.65,
+      "parallel_revise": 0.813333
+    },
+    {
+      "step": 8,
+      "pass_at_1": 0.376667,
+      "majority_vote": 0.433333,
+      "orm_best_of_n": 0.603333,
+      "prm_best_of_n": 0.773333,
+      "parallel_revise": 0.896667
+    },
+    {
+      "step": 16,
+      "pass_at_1": 0.376667,
+      "majority_vote": 0.466667,
+      "orm_best_of_n": 0.676667,
+      "prm_best_of_n": 0.883333,
+      "parallel_revise": 0.95
+    },
+    {
+      "step": 32,
+      "pass_at_1": 0.376667,
+      "majority_vote": 0.51,
+      "orm_best_of_n": 0.73,
+      "prm_best_of_n": 0.943333,
+      "parallel_revise": 0.983333
+    },
+    {
+      "step": 64,
+      "pass_at_1": 0.376667,
+      "majority_vote": 0.506667,
+      "orm_best_of_n": 0.723333,
+      "prm_best_of_n": 0.976667,
+      "parallel_revise": 0.99
+    }
+  ]
+}

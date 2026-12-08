@@ -1,0 +1,178 @@
+[
+  {
+    "id": "dqn-2015",
+    "era": "era-1",
+    "year": 2015,
+    "title": "Human-level control through deep reinforcement learning",
+    "shortTitle": "DQN",
+    "authors": "Mnih et al. (DeepMind)",
+    "venue": "Nature 518, 529–533",
+    "url": "https://doi.org/10.1038/nature14236",
+    "coreContribution": "Combined deep CNNs with Q-learning via experience replay and target networks to achieve human-level Atari 2600 control directly from pixels."
+  },
+  {
+    "id": "alphago-2016",
+    "era": "era-1",
+    "year": 2016,
+    "title": "Mastering the game of Go with deep neural networks and tree search",
+    "shortTitle": "AlphaGo",
+    "authors": "Silver et al. (DeepMind)",
+    "venue": "Nature 529, 484–489",
+    "url": "https://doi.org/10.1038/nature16961",
+    "coreContribution": "Coupled SL/RL policy networks and a value network with asynchronous PUCT Monte Carlo Tree Search, defeating Fan Hui 5–0 and Lee Sedol 4–1."
+  },
+  {
+    "id": "ppo-2017",
+    "era": "era-1",
+    "year": 2017,
+    "title": "Proximal Policy Optimization Algorithms",
+    "shortTitle": "PPO",
+    "authors": "Schulman, Wolski, Dhariwal, Radford, Klimov (OpenAI)",
+    "venue": "arXiv:1707.06347",
+    "url": "https://arxiv.org/abs/1707.06347",
+    "coreContribution": "Replaced TRPO's second-order KL constraint with a first-order clipped probability-ratio surrogate objective, becoming the default policy optimizer for RL and RLHF."
+  },
+  {
+    "id": "alphago-zero-2017",
+    "era": "era-2",
+    "year": 2017,
+    "title": "Mastering the game of Go without human knowledge",
+    "shortTitle": "AlphaGo Zero",
+    "authors": "Silver et al. (DeepMind)",
+    "venue": "Nature 550, 354–359",
+    "url": "https://doi.org/10.1038/nature24270",
+    "coreContribution": "Eliminated human game data, rollouts, and separate networks; trained a single dual-head ResNet purely via self-play MCTS to 5,185 Elo (100–0 vs AlphaGo Lee)."
+  },
+  {
+    "id": "alphazero-2018",
+    "era": "era-2",
+    "year": 2018,
+    "title": "A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play",
+    "shortTitle": "AlphaZero",
+    "authors": "Silver et al. (DeepMind)",
+    "venue": "Science 362(6419) / arXiv:1712.01815",
+    "url": "https://arxiv.org/abs/1712.01815",
+    "coreContribution": "Generalized tabula rasa self-play + PUCT MCTS across Go, Chess (beating Stockfish 8 in 4h), and Shogi (beating Elmo in 2h) using a single domain-agnostic loop."
+  },
+  {
+    "id": "muzero-2020",
+    "era": "era-2",
+    "year": 2020,
+    "title": "Mastering Atari, Go, chess and shogi by planning with a learned model",
+    "shortTitle": "MuZero",
+    "authors": "Schrittwieser et al. (DeepMind)",
+    "venue": "Nature 588, 604–609 / arXiv:1911.08265",
+    "url": "https://arxiv.org/abs/1911.08265",
+    "coreContribution": "Removed the need for known environment rules by learning a value-equivalent latent dynamics model (h, g, f) for MCTS, hitting 731% Atari median score."
+  },
+  {
+    "id": "rlhf-christiano-2017",
+    "era": "era-3",
+    "year": 2017,
+    "title": "Deep Reinforcement Learning from Human Preferences",
+    "shortTitle": "Deep RLHF",
+    "authors": "Christiano, Leike, Brown, Martic, Legg, Amodei (OpenAI & DeepMind)",
+    "venue": "NeurIPS 2017 / arXiv:1706.03741",
+    "url": "https://arxiv.org/abs/1706.03741",
+    "coreContribution": "Demonstrated learning complex control behaviors without hand-crafted reward functions by fitting a Bradley-Terry reward model to pairwise human comparisons."
+  },
+  {
+    "id": "instructgpt-2022",
+    "era": "era-3",
+    "year": 2022,
+    "title": "Training language models to follow instructions with human feedback",
+    "shortTitle": "InstructGPT",
+    "authors": "Ouyang et al. (OpenAI)",
+    "venue": "NeurIPS 2022 / arXiv:2203.02155",
+    "url": "https://arxiv.org/abs/2203.02155",
+    "coreContribution": "Established the canonical 3-stage SFT -> RM -> PPO+KL LLM post-training pipeline; 1.3B InstructGPT was preferred over 175B GPT-3."
+  },
+  {
+    "id": "prm800k-2023",
+    "era": "era-3",
+    "year": 2023,
+    "title": "Let's Verify Step by Step",
+    "shortTitle": "Process Supervision (PRM800K)",
+    "authors": "Lightman et al. (OpenAI)",
+    "venue": "ICLR 2024 / arXiv:2305.20050",
+    "url": "https://arxiv.org/abs/2305.20050",
+    "coreContribution": "Showed step-level Process Reward Models outperform Outcome Reward Models (78.2% vs 72.4% on MATH-500 Best-of-1860) and introduced PRM800K & MATH-500."
+  },
+  {
+    "id": "dpo-2023",
+    "era": "era-3",
+    "year": 2023,
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "shortTitle": "DPO",
+    "authors": "Rafailov, Sharma, Mitchell, Ermon, Manning, Finn (Stanford)",
+    "venue": "NeurIPS 2023 / arXiv:2305.18290",
+    "url": "https://arxiv.org/abs/2305.18290",
+    "coreContribution": "Derived a closed-form mapping between reward functions and KL-optimal policies, turning RLHF into direct binary cross-entropy without a reward model or online PPO."
+  },
+  {
+    "id": "deepseekmath-grpo-2024",
+    "era": "era-4",
+    "year": 2024,
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "shortTitle": "DeepSeekMath / GRPO",
+    "authors": "Shao et al. (DeepSeek-AI)",
+    "venue": "arXiv:2402.03300",
+    "url": "https://arxiv.org/abs/2402.03300",
+    "coreContribution": "Introduced Group Relative Policy Optimization (GRPO), eliminating PPO's Critic network via within-group normalized rollout rewards."
+  },
+  {
+    "id": "deepseek-r1-2025",
+    "era": "era-4",
+    "year": 2025,
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "shortTitle": "DeepSeek-R1",
+    "authors": "Guo et al. (DeepSeek-AI)",
+    "venue": "arXiv:2501.12948",
+    "url": "https://arxiv.org/abs/2501.12948",
+    "coreContribution": "Proved pure rule-based RLVR (R1-Zero) spontaneously induces self-verification, backtracking, and long CoT scaling; R1 hit 79.8% AIME 2024 and 97.3% MATH-500."
+  },
+  {
+    "id": "dapo-drgrpo-gspo-2025",
+    "era": "era-4",
+    "year": 2025,
+    "title": "Post-GRPO RLVR Recipes: DAPO, Dr. GRPO, and GSPO",
+    "shortTitle": "DAPO / Dr. GRPO / GSPO",
+    "authors": "Yu et al. (ByteDance Seed); Liu et al.; Zheng et al. (Qwen)",
+    "venue": "arXiv:2503.14476 / 2503.20783 / 2507.18071",
+    "url": "https://arxiv.org/abs/2503.14476",
+    "coreContribution": "Diagnosed and fixed GRPO's entropy collapse, wrong-answer length bias, difficulty bias, and MoE token-level ratio instability via Clip-Higher, dynamic sampling, token-level loss, and sequence-level ratios."
+  },
+  {
+    "id": "alphaproof-2025",
+    "era": "era-5",
+    "year": 2025,
+    "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+    "shortTitle": "AlphaProof",
+    "authors": "Hubert et al. (Google DeepMind)",
+    "venue": "Nature 2025 (IMO 2024 Silver 28/42)",
+    "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
+    "coreContribution": "Brought AlphaZero MCTS and Test-Time Reinforcement Learning (TTRL) into the Lean 4 formal verifier, solving IMO 2024 Problem 6 and reaching 28/42 Silver."
+  },
+  {
+    "id": "alphaevolve-2025",
+    "era": "era-5",
+    "year": 2025,
+    "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+    "shortTitle": "AlphaEvolve",
+    "authors": "Novikov et al. (Google DeepMind)",
+    "venue": "arXiv:2506.13131",
+    "url": "https://arxiv.org/abs/2506.13131",
+    "coreContribution": "Combined Gemini LLM code mutation with automated evolutionary verification, breaking Strassen's 1969 4x4 complex matrix multiplication record (48 mults) and optimizing Google's Borg & TPUs."
+  },
+  {
+    "id": "gemini-deep-think-2025",
+    "era": "era-5",
+    "year": 2025,
+    "title": "Gemini Deep Think & Welcome to the Era of Experience",
+    "shortTitle": "Gemini Deep Think / Era of Experience",
+    "authors": "Google DeepMind; Silver & Sutton (2025)",
+    "venue": "IMO 2025 Gold (35/42) / ICPC 2025 (10/12) / DeepMind Monograph",
+    "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+    "coreContribution": "United parallel test-time hypothesis synthesis with multi-step RL to earn an official IMO 2025 Gold Medal (35/42) end-to-end in natural language and 10/12 at ICPC 2025, realizing Silver & Sutton's Era of Experience."
+  }
+]
